@@ -23,6 +23,7 @@
 - `astrology-master/`：占星、八字、紫微、奇門、梅花、塔羅易經定局的命理與占卜工具（Claude Code 技能與占卜網頁，有自己的 `README.md`；阿斌是協作者）→ GitHub 私人 repo `astrology-master`；**只放程式，不放客戶出生資料**；本機 `~/.claude/skills/astrology-master/` 是連到這個資料夾的目錄連結（只有一份，改這裡就是改技能）
 - `market-videos/`：追蹤市場分析師（Allen Reminick、Ed Yardeni），排程任務「【每日】市場影片中文摘要」每天 08:00 抓新影片／文章、寫繁中摘要到 `summaries/`、對帳預測（`scorecard.md`） → GitHub 私人 repo `market-videos`；加頻道改 `channels.json`
 - `AI-影片製作/`：AI 影音製作系統（剪輯引擎、動態設計、特效庫、品牌美學、失敗案例、影片 Skills） → GitHub 私人 repo `ai-video-studio`；方案在 `docs/`；**影片、模型、渲染檔不進 git**（放 `D:\video-lab\`），原始素材只讀不動
+- `landing-pages/`：建案／物件登記頁（GitHub Pages https://gary19940110.github.io/landing-pages/ ）→ GitHub 公開 repo `landing-pages`；只放頁面與公開素材，**不放客戶資料**；名單由 Apps Script 收進私人試算表「建案登記頁名單（阿正）」，收件程式在 `hbox-system-private/landing-leads/`
 - 其他部分放在 `hbox-system/` 下，另建資料夾。
 
 ## 工作流程
